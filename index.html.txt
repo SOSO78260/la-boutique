@@ -1,0 +1,40 @@
+HTML
+      
+<!DOCTYPE thml>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <title>joliPanierSoSo</title>
+   <style>
+     body (
+       font-family:Arial,sans-serif;
+       background-color: #f4f4f4;
+       text-align: centre;
+       padding: 50px;
+      )
+      h1 (
+        color: #2c3e50;
+      )
+      p (
+        color: #555;
+      )
+      button  (
+        background-color: #3498db;
+        color:white;
+        border; none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      )
+      button:hover (
+        background-color: #2980b9;
+      )
+    </style>
+   </head>
+   <body>
+     <h1>Bienvenue sur mon permier site </
+    h1>
+      <p>Ce site est code entierement à la main en HTML et CSS.</p>
+      <button onclick="alert('Bravo'tu asclique'!')>Clique ici</button>
+    </body>
+    </html>
